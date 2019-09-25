@@ -1,1 +1,3 @@
-Welcome to the documentation wiki!
+## Abstract
+
+SPU, short for Shared Processing Unit, is a reinvention of the monetizing system on the internet. Ads are progressively being blocked, since they are disturbing and mostly unwanted. However, websites still need a form of income to continue delivering free content. Therefore, we want to use the users unused processing power to run algorithms. This process should not affect the user’s computer performance. Customers who need a highly parallelizable system use our system to run their calculations on our network.
