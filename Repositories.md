@@ -13,7 +13,7 @@
 - User Management
 - Payment Services
 
-## Algorithms
+## Algorithms (to be named)
 - Folder for each Algorithm, to support contributions.
 
 ## Documentation
