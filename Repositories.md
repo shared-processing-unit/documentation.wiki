@@ -4,7 +4,7 @@
 - To be distributed scripts 
 - Integrate Algorithms as 'modules'?
 
-## SPU Frontend (to be named)
+## Frontend
 - Website: Information about our Services
 - Instruction: How to set everything up
 - Registration for Website Owners and Payers
@@ -13,7 +13,7 @@
 - User Management
 - Payment Services
 
-## Algorithms (to be named)
+## Algorithms
 - Folder for each Algorithm, to support contributions.
 
 ## Documentation
