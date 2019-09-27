@@ -4,6 +4,9 @@
 - To be distributed scripts 
 - Integrate Algorithms as 'modules'?
 
+## Client
+- Communication
+
 ## Frontend
 - Website: Information about our Services
 - Instruction: How to set everything up
